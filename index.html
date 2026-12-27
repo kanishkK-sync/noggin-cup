@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101d27" />
+    <meta
+      name="description"
+      content="Big heads. Bigger goals. A complete arcade football championship with 32 nations, original characters and fast one-on-one matches."
+    />
+    <link rel="icon" href="./assets/images/ui/favicon.svg" />
+    <title>Noggin Cup — Big heads. Bigger goals.</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <button class="brand" data-action="home" aria-label="Noggin Cup home">
+          <span class="brand-symbol">N<span>•</span></span
+          ><span>NOGGIN<span class="brand-cup">CUP</span></span>
+        </button>
+        <nav aria-label="Main navigation">
+          <button class="nav-item active" data-action="home">Play</button
+          ><button class="nav-item" data-action="tournament" aria-label="World Cup navigation">
+            World Cup <span class="nav-year">2014</span></button
+          ><button class="nav-item" data-action="help">How to play</button>
+        </nav>
+        <div class="header-tools">
+          <button
+            class="icon-button"
+            data-action="mute"
+            aria-label="Toggle sound"
+            title="Toggle sound"
+            id="sound-toggle"
+          ></button
+          ><button class="icon-button" data-action="settings" aria-label="Settings" title="Settings">
+            <svg viewBox="0 0 24 24">
+              <path d="M10 3h4l1 3 3 1 3 2v5l-3 2-1 3-3 2h-4l-1-3-3-1-3-2v-5l3-2 1-3z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+          </button>
+        </div>
+      </header>
+      <main>
+        <div class="section-line">
+          <span><span class="live-dot"></span> THE BEAUTIFUL GAME. A LITTLE BIGGER.</span
+          ><span class="edition">ARCADE FOOTBALL / VOL. 01</span>
+        </div>
+        <section id="stage" aria-label="Football stadium">
+          <div id="game-root"></div>
+          <div id="ui-root">
+            <div class="loading">
+              <div class="loading-ball"></div>
+              <h2>Warming up…</h2>
+              <p>Opening the stadium</p>
+            </div>
+          </div>
+          <div id="modal-root"></div>
+        </section>
+        <div id="below-stage"></div>
+      </main>
+      <footer>
+        <span
+          >© NOGGIN CUP <b>2026</b> <span class="footer-separator">/</span> MADE FOR THE LOVE OF THE
+          GAME</span
+        ><button data-action="credits">Credits & licenses ↗</button>
+      </footer>
+      <div id="toast" role="status"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "name": "noggin-cup",
+  "version": "1.2.1",
+  "private": true,
+  "type": "module",
+  "description": "Original arcade football with 32 nations, fixed-step physics and a complete 2014-format tournament",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "lint": "eslint .",
+    "validate:assets": "node tools/validate-assets.mjs",
+    "art:generate": "node tools/create-art.mjs",
+    "test:stress": "node tools/stress.mjs",
+    "test:balance": "node tools/balance.mjs",
+    "test:soak": "node tools/soak.mjs",
+    "test:sim": "node tools/sim-check.mjs",
+    "build:portable": "npm run build && node tools/portable.mjs",
+    "test:portable": "node tools/check-portable.mjs",
+    "test:production": "node tools/production-smoke.mjs",
+    "benchmark": "node tools/performance.mjs"
+  },
+  "dependencies": {
+    "howler": "2.2.4",
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.64.1",
+    "eslint": "10.16.0",
+    "globals": "17.15.1",
+    "vite": "8.3.7",
+    "vitest": "5.1.2"
+  },
+  "license": "MIT"
+}

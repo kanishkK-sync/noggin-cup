@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Test & tooling artifacts
+coverage/
+playwright-report/
+test-results/
+blob-report/
+
+# Logs and local files
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+
+# Temporary downloads
+.tmp/
+.browsers/
+release/
+artifacts/
+
+.vscode/
+.idea/
+*.zip
